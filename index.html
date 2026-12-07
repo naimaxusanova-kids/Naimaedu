@@ -117,6 +117,44 @@ textarea.in{resize:vertical;min-height:90px;line-height:1.45}
 .badge.sample{background:var(--sun-soft);color:var(--g2);border-color:transparent}
 .empty{padding:28px;text-align:center;color:var(--ink-2);border:2px dashed var(--line);border-radius:var(--r);background:var(--sheet)}
 .empty h3{color:var(--ink);margin-bottom:6px}
+/* 1-sinf: 20 ichida hisob */
+.g1hero{display:flex;flex-direction:column;gap:14px;padding:20px}
+.g1steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px}
+.g1step{display:flex;flex-direction:column;gap:6px;text-align:left;padding:14px;border-radius:14px;border:2px solid var(--line);background:var(--sheet);font:inherit;color:var(--ink);cursor:pointer}
+.g1step:hover{border-color:var(--ink-3)}
+.g1step b{font-family:var(--f-display);font-size:17px}
+.g1step .ex{font-family:var(--f-display);font-size:20px;font-weight:600;color:var(--btn)}
+.g1step small{color:var(--ink-2);font-size:13px;line-height:1.35}
+.g1step .no{flex:none;display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--btn);color:#fff;font-weight:700;font-size:14px}
+.g1viz{margin-top:10px;display:flex;flex-direction:column;gap:6px;align-items:flex-start}
+.g1viz svg{max-width:100%;height:auto}
+.g1viz .way{font-family:var(--f-display);font-size:20px;font-weight:600;color:var(--ink)}
+.g1err{display:flex;flex-wrap:wrap;gap:8px}
+.g1err span{padding:6px 10px;border-radius:10px;background:var(--bad-soft);color:var(--ink);font-weight:600}
+.pbox .g1viz svg{background:#fffdf6;border-radius:8px;padding:4px}
+.pbox .g1viz .way{color:var(--chalk);font-size:17px}
+.qcard .opts.big .opt{font-size:28px;justify-content:center;min-height:72px}
+/* Qadam-baqadam yechish */
+div.g1step{cursor:default}
+.g1step .acts2{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
+.stp{display:flex;flex-direction:column;gap:14px}
+.stp .task{font-family:var(--f-display);font-size:clamp(34px,6vw,54px);font-weight:700;color:var(--btn);line-height:1}
+.stp .frames svg{width:100%;max-width:520px;height:auto}
+.stp .srow{display:flex;align-items:center;gap:12px;font-family:var(--f-display);font-size:clamp(24px,4vw,34px);font-weight:600;padding:8px 12px;border-radius:12px;border:2px solid transparent}
+.stp .srow .sn{flex:none;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:var(--paper);border:1px solid var(--line);font-size:15px;color:var(--ink-2)}
+.stp .srow.cur{border-color:var(--btn);background:var(--sheet)}
+.stp .srow.done{color:var(--ok)}
+.stp .srow.done .sn{background:var(--ok);color:#fff;border:0}
+.stp .slot{display:inline-grid;place-items:center;min-width:1.6em;padding:0 .15em;border:3px dashed var(--btn);border-radius:10px;color:var(--ink);background:#fff}
+.stp .done .slot{border-style:solid;border-color:var(--ok);background:var(--ok-soft);color:var(--ok)}
+.stp .hint{font-size:17px;font-weight:500;color:var(--ink-2);min-height:24px}
+.stp .hint.no{color:var(--bad);font-weight:600}
+.stp .chain{font-family:var(--f-display);font-size:clamp(22px,3.6vw,30px);font-weight:700;color:var(--ok);padding:12px 14px;border-radius:12px;background:var(--ok-soft)}
+.stp .pad{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;max-width:640px;touch-action:manipulation}
+.stp .pad button{min-height:62px;border-radius:14px;border:2px solid var(--line);background:var(--sheet);font-family:var(--f-display);font-size:28px;font-weight:700;color:var(--ink)}
+.stp .pad button.ok{background:var(--btn);color:#fff;border-color:var(--btn);grid-column:span 2}
+.stp .pad button:active{transform:scale(.96)}
+@media (max-width:560px){.stp .pad{grid-template-columns:repeat(4,1fr)}.stp .pad button.ok{grid-column:span 2}}
 
 /* Home */
 .hero{display:grid;grid-template-columns:1.3fr 1fr;gap:20px;align-items:stretch}
@@ -211,7 +249,7 @@ textarea.in{resize:vertical;min-height:90px;line-height:1.45}
 .pbox .opt.ok{background:rgba(85,196,135,.25);border-color:#55C487}
 .pbox .opt.no{background:rgba(240,122,106,.25);border-color:#F07A6A}
 .pbox .in{background:transparent;color:var(--board-ink);border-color:color-mix(in srgb,var(--board-ink) 30%,transparent)}
-.pc1{--pc:#F07A6A} .pc2{--pc:#73A2E6} .pc3{--pc:#F2CF5B}
+.pc1{--pc:#F07A6A} .pc2{--pc:#73A2E6} .pc3{--pc:#F2CF5B} .pc4{--pc:#7FD8A4}
 .duel-arena{touch-action:manipulation;-webkit-user-select:none;user-select:none}
 #v-duel:fullscreen{background:var(--board);overflow:auto;padding:12px}
 #v-duel:fullscreen .board{min-height:calc(100vh - 24px);box-sizing:border-box}
@@ -230,7 +268,12 @@ textarea.in{resize:vertical;min-height:90px;line-height:1.45}
 @media (max-width:760px){ .players{grid-template-columns:1fr!important} }
 .pbox{border-color:var(--pc)}
 .pbox .pn{font-weight:700;color:var(--pc);display:flex;justify-content:space-between}
-.road i.pc1,.road i.pc2,.road i.pc3{background:var(--pc)}
+.road i.pc1,.road i.pc2,.road i.pc3,.road i.pc4{background:var(--pc)}
+.duel-arena{position:relative}
+.duel-arena.counting .pq,.duel-arena.counting .kpad,.duel-arena.counting .opts,.duel-arena.counting .adisp{visibility:hidden}
+.cdown{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none;z-index:5}
+.cdown b{font-family:var(--f-display);font-size:clamp(90px,16vw,200px);font-weight:700;color:var(--chalk);text-shadow:0 6px 30px rgba(0,0,0,.45);animation:pop .5s ease-out}
+.players.n4 .pbox{padding:10px} .players.n4 .kk{min-height:46px;font-size:20px} .players.n4 .pbox .pq{font-size:26px}
 .winner{text-align:center;padding:30px 10px;display:flex;flex-direction:column;gap:12px;align-items:center}
 .winner .crown{font-family:var(--f-display);font-size:54px;color:var(--chalk);font-weight:700;line-height:1.05}
 .confetti{position:fixed;inset:0;pointer-events:none;z-index:80;overflow:hidden}
@@ -366,7 +409,7 @@ textarea.in{resize:vertical;min-height:90px;line-height:1.45}
       <button class="tab" data-view="lessons" type="button">Mavzu mashqi</button>
       <button class="tab" data-view="review" type="button">Takrorlash</button>
       <button class="tab" data-view="mix" type="button">Aralash</button>
-      <button class="tab" data-view="duel" type="button">Duel 2–3</button>
+      <button class="tab" data-view="duel" type="button">Bellashuv</button>
     </nav>
   </div>
 </header>
@@ -472,6 +515,9 @@ function recordAnswer(lessonId, ok){
 
 /* ---------- Navigatsiya ---------- */
 function go(view){
+  if (view!=="quiz") S.steps = null;
+  if (+S.grade===1 && G1_HIDDEN_TABS.includes(view)) view = "home";
+  syncTabs();
   S.view = view;
   $$(".view").forEach(v => v.hidden = v.id !== "v-"+view);
   $$(".tab").forEach(t => t.toggleAttribute("aria-current", t.dataset.view === view || (view==="quiz" && t.dataset.view==="lessons")));
@@ -480,7 +526,8 @@ function go(view){
   window.scrollTo({top:0});
 }
 function setGrade(g){
-  S.grade = +g; LS.set("nx_grade", S.grade);
+  S.grade = +g; LS.set("nx_grade", S.grade); syncTabs();
+  if (+S.grade===1 && G1_HIDDEN_TABS.includes(S.view)) { go("home"); $$(".gchip").forEach(c => c.setAttribute("aria-pressed", String(+c.dataset.g===S.grade))); return; }
   if (S.subject && !SUBJECTS[S.grade].includes(S.subject)) S.subject = null;
   $$(".gchip").forEach(c => c.setAttribute("aria-pressed", String(+c.dataset.g===S.grade)));
   if (S.view==="quiz") go("lessons"); else render(S.view);
@@ -494,6 +541,7 @@ function sign(){ return `<div class="sign">Muallif: Naima Xusanova</div>`; }
 
 /* ================= BOSH SAHIFA ================= */
 function rHome(){
+  if (+S.grade===1) return rHome1();
   const g = S.grade, L = lessonsOf(g), qn = L.reduce((n,l)=>n+(l.questions||[]).length,0);
   const subjCards = SUBJECTS[g].map(s => {
     const n = lessonsOf(g,s).length;
@@ -609,7 +657,18 @@ const RN = (a,b) => a + Math.floor(Math.random()*(b-a+1));
 const pickOne = a => a[Math.floor(Math.random()*a.length)];
 const fmt = n => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, " ");
 const GEN_KINDS = { karra:"Karra jadvali", bolish:"Bo‘lish", qoshish:"Qo‘shish", ayirish:"Ayirish", nomalum:"Noma’lum son", masala:"Masalalar" };
-const genKindsFor = g => +g<=1 ? ["qoshish","ayirish","nomalum","masala"] : Object.keys(GEN_KINDS);
+/* 1-sinf: 20 ichida hisob — darslikdagi usullar ketma-ketligida (1-sinf Matematika, II qism, 11–18-darslar) */
+const G1_KINDS = {
+  tarkib:  { t:"Son tarkibi",            no:1, ex:"7 = 4 + □",  d:"10 gacha sonlarni ikki qismga ajratish. Hamma keyingi usullarning asosi." },
+  toldir:  { t:"10 gacha to‘ldirish",     no:2, ex:"6 + □ = 10", d:"Qaysi son bilan 10 bo‘ladi? 10 dan o‘tib qo‘shishning kaliti." },
+  birlik:  { t:"O‘nlik va birliklar",     no:3, ex:"12 + 4 = □", d:"10 dan o‘tmasdan: 10 + 3, 12 + 4, 14 − 3, 16 − 6 (13–14-darslar)." },
+  otib:    { t:"10 dan o‘tib qo‘shish",   no:4, ex:"8 + 5 = □",  d:"To‘liq o‘nlikni ajratish: 8 + 5 = 8 + 2 + 3 = 13 (11–12-darslar)." },
+  otayir:  { t:"Bo‘laklab ayirish",       no:5, ex:"13 − 5 = □", d:"Ayriluvchini bo‘laklaymiz: 13 − 5 = (13 − 3) − 2 = 8 (15–16-darslar)." },
+  onlik:   { t:"O‘nlikdan ayirish",       no:6, ex:"12 − 8 = □", d:"O‘nlikdan ayirib, birliklarni qo‘shamiz: 12 − 8 = (10 − 8) + 2 = 4 (17–18-darslar)." },
+  aralash1:{ t:"Aralash: 20 ichida",      no:7, ex:"9 + 7, 15 − 8", d:"4–6-bosqich misollari aralash. Ayirishda ikkala usul navbat bilan ko‘rsatiladi." }
+};
+Object.keys(G1_KINDS).forEach(k => GEN_KINDS[k] = G1_KINDS[k].t);
+const genKindsFor = g => +g<=1 ? Object.keys(G1_KINDS) : Object.keys(GEN_KINDS).filter(k=>!G1_KINDS[k]);
 const genLevel = (g, easy) => Math.max(1, Math.min(4, +g - (easy?1:0)));
 const NAMES = ["Ali","Malika","Sardor","Zarina","Bobur","Madina","Jasur","Nilufar","Aziz","Laylo"];
 const ITEMS = ["olma","nok","qalam","daftar","kitob","konfet","shar","gul","tugma","yong‘oq"];
@@ -624,7 +683,221 @@ function mulPair(lv){
   if (lv>=4 && Math.random()<.5) return [RN(11,49), RN(2,9)];
   const [lo,hi]=tbl(lv); return [RN(lo,hi), RN(lv<=1?1:2, lv<=1?5:10)];
 }
+/* O'nlik ramka: 20 ta katak (2 ta ramka, har biri 2×5). Holatlar: a — ko'k, b — to'q sariq, x — o'chirilgan, "" — bo'sh */
+function tenFrames(cells){
+  const R=15, G=36, W=5*G, H=2*G, gap=22, n = cells.length>10 ? 2 : 1;
+  let s=`<svg viewBox="0 0 ${n*W+(n-1)*gap+8} ${H+8}" width="${(n*W+(n-1)*gap+8)}" height="${H+8}" role="img" aria-label="O‘nlik ramka">`;
+  for (let f=0; f<n; f++){
+    const ox=4+f*(W+gap), oy=4;
+    s+=`<rect x="${ox}" y="${oy}" width="${W}" height="${H}" rx="6" fill="#fff" stroke="#2C3E66" stroke-width="2.5"/>`;
+    for (let i=1;i<5;i++) s+=`<line x1="${ox+i*G}" y1="${oy}" x2="${ox+i*G}" y2="${oy+H}" stroke="#2C3E66" stroke-width="1.2"/>`;
+    s+=`<line x1="${ox}" y1="${oy+G}" x2="${ox+W}" y2="${oy+G}" stroke="#2C3E66" stroke-width="1.2"/>`;
+    for (let i=0;i<10;i++){
+      const c=cells[f*10+i]; if (!c) continue;
+      const cx=ox+(i%5)*G+G/2, cy=oy+Math.floor(i/5)*G+G/2;
+      const col = c[0]==="a" ? "#3B6FD4" : "#F08A2B";
+      s+=`<circle cx="${cx}" cy="${cy}" r="${R}" fill="${col}" ${c.includes("x")?'fill-opacity=".28"':''}/>`;
+      if (c.includes("x")) s+=`<path d="M${cx-11} ${cy-11}L${cx+11} ${cy+11}M${cx+11} ${cy-11}L${cx-11} ${cy+11}" stroke="#C0392B" stroke-width="4" stroke-linecap="round"/>`;
+    }
+  }
+  return s+`</svg>`;
+}
+const fill = (arr, n, v) => { for (let i=0;i<n;i++) arr.push(v); return arr; };
+const pad20 = arr => { while (arr.length<20) arr.push(""); return arr; };
+const vizHTML = (cells, way) => `<div class="g1viz">${tenFrames(cells)}${way?`<div class="way num">${way}</div>`:""}</div>`;
+/* Variantlar: avval bolalar ko'p qiladigan xatolar, keyin yaqin sonlar */
+function g1Opts(a, traps){
+  const c=[]; [...traps, a+1, a-1, a+2, a-2, a+10, a-10].forEach(v=>{ if (Number.isInteger(v) && v>=0 && v<=20 && v!==a && !c.includes(v) && c.length<3) c.push(v); });
+  return [a, ...c].map(String);
+}
+function genG1(kind){
+  const mixed = kind==="aralash1";
+  if (mixed) kind = pickOne(["otib","otib","otayir","onlik"]);
+  let q, a, ex, way, cells, traps=[];
+  if (kind==="tarkib"){
+    const n=RN(3,10), x=RN(1,n-1); a=n-x;
+    q = Math.random()<.5 ? `${n} = ${x} + □` : `${n} = □ + ${x}`;
+    ex=""; way=`${n} = ${x} + ${a}`; traps=[n+x, a+1, a-1];
+    cells=fill(fill(fill([],x,"a"),a,"b"),10-n,"");
+  } else if (kind==="toldir"){
+    const x=RN(1,9); a=10-x;
+    q = Math.random()<.6 ? `${x} + □ = 10` : `□ + ${x} = 10`;
+    ex=`Ramkada ${x} ta to‘la va ${a} ta bo‘sh katak bor.`; way=`${x} + ${a} = 10`; traps=[x, a+1, a-1];
+    cells=fill(fill([],x,"a"),a,"");
+  } else if (kind==="birlik"){
+    const t=RN(0,3), u=RN(1,8);
+    if (t===0){ a=10+u; q=`10 + ${u} = □`; way=`1 o‘nlik va ${u} birlik = ${a}`; traps=[u, a+1, a-1]; cells=pad20(fill(fill([],10,"a"),u,"b")); }
+    else if (t===1){ const x=RN(1,8), y=RN(1,9-x); a=10+x+y; q=`${10+x} + ${y} = □`; way=`${10+x} + ${y} = 10 + (${x} + ${y}) = 10 + ${x+y} = ${a}`; traps=[x+y, a+1, a-1]; cells=pad20(fill(fill(fill([],10,"a"),x,"a"),y,"b")); }
+    else if (t===2){ const x=RN(2,9), y=RN(1,x-1); a=10+x-y; q=`${10+x} − ${y} = □`; way=`${10+x} − ${y} = 10 + (${x} − ${y}) = 10 + ${x-y} = ${a}`; traps=[x-y, a+1, a-1]; cells=pad20(fill(fill(fill([],10,"a"),x-y,"a"),y,"ax")); }
+    else { const x=RN(1,9); if (Math.random()<.5){ a=10; q=`${10+x} − ${x} = □`; way=`${10+x} − ${x} = 10`; traps=[x, 20, 11]; cells=pad20(fill(fill([],10,"a"),x,"ax")); } else { a=x; q=`${10+x} − 10 = □`; way=`${10+x} − 10 = ${x}`; traps=[10+x, 10, x+1]; cells=pad20(fill(fill([],10,"ax"),x,"a")); } }
+    ex="";
+  } else if (kind==="otib"){
+    let x, y; do { x=RN(2,9); y=RN(2,9); } while (x+y<=10);
+    a=x+y; q=`${x} + ${y} = □`;
+    const big=Math.max(x,y), sm=Math.min(x,y), need=10-big, rest=sm-need;
+    way = x>=y ? `${x} + ${y} = (${x} + ${need}) + ${rest} = 10 + ${rest} = ${a}`
+               : `${x} + ${y} = ${y} + ${x} = (${y} + ${need}) + ${rest} = 10 + ${rest} = ${a}`;
+    ex = `${big} ni 10 gacha to‘ldiramiz: ${sm} = ${need} + ${rest}.`;
+    traps=[a-10, a-1, a+1]; cells=pad20(fill(fill(fill([],big,"a"),need,"b"),rest,"b"));
+  } else if (kind==="onlik"){ // o'nlikdan ayirish (17-dars): 12 − 8 = (10 − 8) + 2
+    let c, y; do { c=RN(11,18); y=RN(2,9); } while (c-y>=10 || c-y<1);
+    const u=c-10, fromTen=10-y; a=c-y; q=`${c} − ${y} = □`;
+    way=`${c} − ${y} = (10 − ${y}) + ${u} = ${fromTen} + ${u} = ${a}`;
+    ex=`${c} = 10 + ${u}. ${y} ni o‘nlikdan ayiramiz va ${u} birlikni qo‘shamiz.`;
+    traps=[10+(y-u), y-u, a+1];      // ko'p uchraydigan xato: birliklardan ayira olmay, kattadan kichikni ayirish
+    cells=pad20(fill(fill(fill([],fromTen,"a"),y,"ax"),u,"a"));
+  } else { // otayir — bo'laklab ayirish (15-dars)
+    let c, y; do { c=RN(11,18); y=RN(2,9); } while (c-y>=10 || c-y<1);
+    const u=c-10, more=y-u; a=c-y; q=`${c} − ${y} = □`;
+    way=`${c} − ${y} = (${c} − ${u}) − ${more} = 10 − ${more} = ${a}`;
+    ex=`${y} ni bo‘laklaymiz: ${y} = ${u} + ${more}.`;
+    traps=[10+more, more, a+1];      // ko'p uchraydigan xato: kattadan kichikni ayirib yuborish (${y}−${u})
+    const cells0=fill(fill([],10-more,"a"),more,"ax"); cells=pad20(fill(cells0,u,"ax"));
+  }
+  if (mixed && (kind==="otayir" || kind==="onlik")) ex = (kind==="onlik" ? "O‘nlikdan ayirish usuli. " : "Bo‘laklab ayirish usuli. ") + ex;
+  const opts=g1Opts(a, traps);
+  return { gen:true, g1:true, kind, type:"choice", q, answer:String(a), options:opts, shown:shuffle(opts), explain:ex, way, viz:vizHTML(cells, way), lessonId:"gen:"+kind };
+}
+/* ================= QADAM-BAQADAM YECHISH =================
+   Bola usulni o'zi bajaradi: har qadamda bitta kichik misol, o'nlik ramka har qadamdan keyin o'zgaradi. */
+const STEP_KINDS = ["otib","otayir","onlik"];
+function stepProblem(kind){
+  const F = (...parts) => { const c=[]; parts.forEach(([n,v])=>fill(c,n,v)); return c; };
+  if (kind==="otib"){
+    let x, y; do { x=RN(2,9); y=RN(2,9); } while (x+y<=10);
+    const big=Math.max(x,y), sm=Math.min(x,y), need=10-big, rest=sm-need, a=x+y, swap=x<y;
+    return { task:`${x} + ${y}`, answer:a,
+      start: F([big,"a"],[10-big,""],[sm,"b"],[10-sm,""]),
+      steps:[
+        { p:`${big} + □ = 10`, ans:need, hint:`${swap?`Avval o‘rin almashtiramiz: ${x} + ${y} = ${y} + ${x}. `:""}Birinchi ramkada nechta bo‘sh katak bor?`,
+          after: F([big,"a"],[10-big,""],[sm,"b"],[10-sm,""]) },
+        { p:`${sm} = ${need} + □`, ans:rest, hint:`${sm} ni ikki bo‘lakka bo‘lamiz: ${need} tasi birinchi ramkaga o‘tadi. Nechtasi qoladi?`,
+          after: F([big,"a"],[need,"b"],[rest,"b"],[10-rest,""]) },
+        { p:`10 + ${rest} = □`, ans:a, hint:`Bitta to‘la o‘nlik va ${rest} ta birlik.`,
+          after: F([big,"a"],[need,"b"],[rest,"b"],[10-rest,""]) } ],
+      chain: `${x} + ${y} = ${swap?`${y} + ${x} = `:""}(${big} + ${need}) + ${rest} = 10 + ${rest} = ${a}` };
+  }
+  let c, y; do { c=RN(11,18); y=RN(2,9); } while (c-y>=10 || c-y<1);
+  const u=c-10, a=c-y;
+  if (kind==="otayir"){
+    const more=y-u;
+    return { task:`${c} − ${y}`, answer:a,
+      start: F([10,"a"],[u,"a"],[10-u,""]),
+      steps:[
+        { p:`${c} = 10 + □`, ans:u, hint:`${c} da bitta o‘nlik bor. Ikkinchi ramkada nechta birlik bor?`, after: F([10,"a"],[u,"a"],[10-u,""]) },
+        { p:`${y} = ${u} + □`, ans:more, hint:`${y} ni bo‘laklaymiz: avval ${u} ta birlikni olamiz. Yana nechta olish kerak?`, after: F([10,"a"],[u,"a"],[10-u,""]) },
+        { p:`${c} − ${u} = □`, ans:10, hint:`Ikkinchi ramkadagi ${u} ta birlikni olib tashlaymiz. Nechta qoldi?`, after: F([10,"a"],[u,"ax"],[10-u,""]) },
+        { p:`10 − ${more} = □`, ans:a, hint:`Yana ${more} tasini o‘nlikdan olamiz.`, after: F([10-more,"a"],[more,"ax"],[u,"ax"],[10-u,""]) } ],
+      chain: `${c} − ${y} = (${c} − ${u}) − ${more} = 10 − ${more} = ${a}` };
+  }
+  // onlik: o'nlikdan ayirish
+  return { task:`${c} − ${y}`, answer:a,
+    start: F([10,"a"],[u,"b"],[10-u,""]),
+    steps:[
+      { p:`${c} = 10 + □`, ans:u, hint:`${c} ni o‘nlik va birliklarga ajratamiz. Ikkinchi ramkada nechta birlik bor?`, after: F([10,"a"],[u,"b"],[10-u,""]) },
+      { p:`10 − ${y} = □`, ans:10-y, hint:`${y} ni to‘la o‘nlikdan olamiz. O‘nlikda nechta qoldi?`, after: F([10-y,"a"],[y,"ax"],[u,"b"],[10-u,""]) },
+      { p:`${10-y} + ${u} = □`, ans:a, hint:`O‘nlikdan qolganiga ${u} ta birlikni qo‘shamiz.`, after: F([10-y,"a"],[y,"ax"],[u,"b"],[10-u,""]) } ],
+    chain: `${c} − ${y} = (10 − ${y}) + ${u} = ${10-y} + ${u} = ${a}` };
+}
+/* Bitta mashg'ulotda bir misol ikki marta tushmasin */
+function freshStep(T){ let P, g=0; do { P=stepProblem(T.kind); } while (T.used.has(P.task) && g++<60); T.used.add(P.task); return P; }
+function startSteps(kind, count){
+  S.quiz = null;
+  const used = new Set();
+  S.steps = { kind, count:count||5, n:0, clean:0, used, P:null, j:0, typed:"", miss:0, hadMiss:false, done:false, fb:"", fbBad:false, back:"home" };
+  S.steps.P = freshStep(S.steps);
+  go("quiz");
+}
+function rSteps(){
+  const T=S.steps, P=T.P, el=$("#v-quiz"), info=G1_KINDS[T.kind];
+  if (T.n >= T.count) return rStepsEnd();
+  const cells = T.j===0 ? P.start : P.steps[T.j-1].after;
+  const rows = P.steps.slice(0, Math.min(T.j+1, P.steps.length)).map((st,k)=>{
+    const done = k<T.j, val = done ? st.ans : (T.typed || "&nbsp;");
+    return `<div class="srow ${done?"done":"cur"}"><span class="sn">${done?"✓":k+1}</span><span class="num">${esc(st.p).replace("□", `<span class="slot">${val}</span>`)}</span></div>`;
+  }).join("");
+  const keys=["1","2","3","4","5","6","7","8","9","0","⌫","OK"];
+  el.innerHTML = `<div class="quiz"><div class="qhead">
+      <div><span class="eyebrow">${info.no}-bosqich · qadam-baqadam · ${T.n+1} / ${T.count}-misol</span><h2 style="font-size:22px">${esc(info.t)}</h2></div>
+      <div class="row"><span class="stars num">★ ${S.stars}</span><button class="btn ghost sm" type="button" id="sExit">Chiqish</button></div></div>
+    <div class="sheet ruled qcard stp" id="sCard">
+      <div class="task num">${esc(P.task)} = ?</div>
+      <div class="frames">${tenFrames(cells)}</div>
+      <div style="display:flex;flex-direction:column;gap:6px">${rows}</div>
+      ${T.done ? `<div class="chain num">${esc(P.chain)}</div>
+        <div class="row" style="justify-content:flex-end"><button class="btn sun" type="button" id="sNext">${T.n+1<T.count?"Keyingi misol":"Natijani ko‘rish"}</button></div>`
+      : `<div class="hint ${T.fbBad?"no":""}" aria-live="polite">${esc(T.fb || P.steps[T.j].hint)}</div>
+        <div class="pad">${keys.map(k=>`<button type="button" class="${k==="OK"?"ok":""}" data-sk="${k}" aria-label="${k==="⌫"?"o‘chirish":k}">${k}</button>`).join("")}</div>`}
+    </div>${sign()}</div>`;
+  $("#sExit").onclick=()=>{ const b=T.back; S.steps=null; go(b); };
+  $$("#sCard [data-sk]").forEach(b=>b.addEventListener("pointerdown", e=>{ e.preventDefault(); stepKey(b.dataset.sk); }));
+  const nx=$("#sNext"); if (nx){ nx.onclick=stepNextProblem; nx.focus(); }
+}
+function stepKey(k){
+  const T=S.steps; if (!T || T.done) return;
+  const st=T.P.steps[T.j];
+  if (k==="⌫"){ T.typed=T.typed.slice(0,-1); T.fb=""; T.fbBad=false; return rSteps(); }
+  if (k!=="OK"){ if (T.typed.length<2){ T.typed+=k; T.fb=""; T.fbBad=false; } return rSteps(); }
+  if (!T.typed){ beepless(); return; }
+  if (+T.typed===st.ans){
+    T.j++; T.typed=""; T.miss=0; T.fb=""; T.fbBad=false;
+    if (T.j>=T.P.steps.length){ T.done=true; if(!T.hadMiss){ T.clean++; S.stars++; LS.set("nx_stars", S.stars); } }
+    return rSteps();
+  }
+  T.miss++; T.hadMiss=true; T.typed="";
+  if (T.miss>=2){ T.fb=`To‘g‘ri javob: ${st.ans}. Ramkaga qarab, keyingi qadamga o‘tamiz.`; T.fbBad=true; T.j++; T.miss=0;
+    if (T.j>=T.P.steps.length) T.done=true; }
+  else { T.fb=`Yana bir marta o‘ylab ko‘r. ${st.hint}`; T.fbBad=true; }
+  rSteps(); const c=$("#sCard"); if (c) c.classList.add("shake");
+}
+function beepless(){ const c=$("#sCard"); if (c){ c.classList.remove("shake"); void c.offsetWidth; c.classList.add("shake"); } }
+function stepNextProblem(){
+  const T=S.steps; T.n++; T.P=freshStep(T); T.j=0; T.typed=""; T.miss=0; T.hadMiss=false; T.done=false; T.fb=""; T.fbBad=false; rSteps();
+}
+function rStepsEnd(){
+  const T=S.steps, info=G1_KINDS[T.kind];
+  $("#v-quiz").innerHTML = `<div class="quiz"><div class="sheet result">
+    <span class="eyebrow">${info.no}-bosqich · ${esc(info.t)} · qadam-baqadam</span>
+    <div class="score-big num" style="color:${T.clean>=T.count-1?"var(--ok)":"var(--g2)"}">${T.clean}/${T.count}</div>
+    <h2 style="font-size:24px">${T.clean>=T.count-1?"Usulni tushunding! Endi tezkor testda sinab ko‘r.":"Yana bir marta qadam-baqadam ishlaylik."}</h2>
+    <p class="muted" style="margin:0">Xatosiz yechilgan misollar soni.</p>
+    <div class="row" style="justify-content:center">
+      <button class="btn sun" type="button" id="seAgain">Yana 5 ta misol</button>
+      <button class="btn ghost" type="button" id="seTest">Tezkor testga o‘tish</button>
+      <button class="btn ghost" type="button" id="seBack">Ortga</button>
+    </div></div>${sign()}</div>`;
+  $("#seAgain").onclick=()=>startSteps(T.kind, T.count);
+  $("#seTest").onclick=()=>{ S.steps=null; startG1(T.kind, 10); };
+  $("#seBack").onclick=()=>{ const b=T.back; S.steps=null; go(b); };
+}
+document.addEventListener("keydown", e=>{
+  if (!S.steps || $("#v-quiz").hidden || S.steps.done) return;
+  if (/^[0-9]$/.test(e.key)) { e.preventDefault(); stepKey(e.key); }
+  else if (e.key==="Backspace") { e.preventDefault(); stepKey("⌫"); }
+  else if (e.key==="Enter") { e.preventDefault(); stepKey("OK"); }
+});
+
+/* Shu qurilmada ko'p adashilgan misollar: ular keyingi mashqlarda qayta chiqadi */
+const G1ERR = { get(){ return LS.get("nx_g1err", {}); }, set(v){ LS.set("nx_g1err", v); } };
+function g1Mark(q, ok){
+  if (!q || !q.g1) return;
+  const e=G1ERR.get(), k=q.q;
+  if (!ok){ const r=e[k]||{n:0, q:{...q, shown:undefined}}; r.n++; r.last=Date.now(); e[k]=r; }
+  else if (e[k]){ e[k].n--; if (e[k].n<=0) delete e[k]; }
+  G1ERR.set(e);
+}
+function g1ErrList(kinds){
+  const e=G1ERR.get();
+  return Object.values(e).filter(r=>!kinds || kinds.includes(r.q.kind) || (kinds.includes("aralash1") && /otib|otayir|onlik/.test(r.q.kind))).sort((x,y)=>y.n-x.n || y.last-x.last);
+}
+function g1FromErr(r){ const o={...r.q}; o.shown=shuffle(o.options); return o; }
+
 function genOne(kind, lv){
+  if (G1_KINDS[kind]){
+    const errs = g1ErrList([kind]);
+    if (errs.length && Math.random()<.3) return g1FromErr(pickOne(errs.slice(0,6)));
+    return genG1(kind);
+  }
   let q, a, ex;
   if (kind==="karra"){ const [x,y]=mulPair(lv); a=x*y; q=`${fmt(x)} · ${y} = ?`; ex=`${fmt(x)} · ${y} = ${fmt(a)}`; }
   else if (kind==="bolish"){ let [x,y]=mulPair(lv); if (x>10) [x,y]=[y,x]; const p=x*y; a=y; q=`${fmt(p)} : ${x} = ?`; ex=`${fmt(p)} : ${x} = ${a}, chunki ${x} · ${a} = ${fmt(p)}`; }
@@ -690,6 +963,7 @@ function startReview({lessonIds, count, weak, title}){
   go("quiz");
 }
 function rQuiz(){
+  if (S.steps) return rSteps();
   const Q = S.quiz, el = $("#v-quiz");
   if (!Q){ go("lessons"); return; }
   if (Q.i >= Q.qs.length) return rQuizEnd();
@@ -698,7 +972,7 @@ function rQuiz(){
   const dots = Q.qs.map((_,k)=>`<i class="${k<Q.res.length?(Q.res[k].ok?"ok":"no"):k===Q.i?"cur":""}"></i>`).join("");
   const body = q.type==="input"
     ? `<form class="ansrow" id="ansForm"><input class="in" id="ansIn" autocomplete="off" placeholder="Javobingizni yozing" aria-label="Javob"><button class="btn" type="submit">Tekshirish</button></form>`
-    : `<div class="opts">${q.shown.map((o,k)=>`<button class="opt" type="button" data-o="${esc(o)}"><span class="k">${keys[k]||k+1}</span><span>${esc(o)}</span></button>`).join("")}</div>`;
+    : `<div class="opts${q.g1?" big":""}">${q.shown.map((o,k)=>`<button class="opt" type="button" data-o="${esc(o)}"><span class="k">${keys[k]||k+1}</span><span>${esc(o)}</span></button>`).join("")}</div>`;
   el.innerHTML = `<div class="quiz">
     <div class="qhead">
       <div><span class="eyebrow">${esc(Q.sub)}</span><h2 style="font-size:22px">${esc(Q.title)}</h2></div>
@@ -726,13 +1000,13 @@ function isRight(q, v){
 function judge(v, btn){
   const Q=S.quiz; if (Q.answered) return; Q.answered=true;
   const q=Q.qs[Q.i], ok=isRight(q,v);
-  Q.res.push({ok, q, given:v}); recordAnswer(q.lessonId, ok);
+  Q.res.push({ok, q, given:v}); recordAnswer(q.lessonId, ok); g1Mark(q, ok);
   if (q.type!=="input"){
     $$("#qCard .opt").forEach(b => { b.disabled=true; if (norm(b.dataset.o)===norm(q.answer)) b.classList.add("ok"); });
     if (!ok && btn) btn.classList.add("no");
   } else { $("#ansIn").disabled=true; $("#ansForm button").disabled=true; }
   if (!ok) $("#qCard").classList.add("shake");
-  $("#qFb").innerHTML = `<div class="feedback ${ok?"ok":"no"}"><div>${ok?"To‘g‘ri! +1 yulduzcha":"Bu safar xato."}${!ok?` <span style="color:var(--ink)">To‘g‘ri javob: <b>${esc(q.answer)}</b></span>`:""}${q.explain?`<p>${esc(q.explain)}</p>`:""}</div></div>
+  $("#qFb").innerHTML = `<div class="feedback ${ok?"ok":"no"}"><div>${ok?"To‘g‘ri! +1 yulduzcha":"Bu safar xato."}${!ok?` <span style="color:var(--ink)">To‘g‘ri javob: <b>${esc(q.answer)}</b></span>`:""}${q.g1 ? (ok ? `<p class="num">${esc(q.way)}</p>` : `${q.explain?`<p>${esc(q.explain)}</p>`:""}${q.viz}`) : q.explain?`<p>${esc(q.explain)}</p>`:""}</div></div>
     <div class="row" style="margin-top:12px;justify-content:flex-end"><button class="btn" type="button" id="qNext">${Q.i+1<Q.qs.length?"Keyingi savol":"Natijani ko‘rish"}</button></div>`;
   $("#v-quiz .stars").textContent = "★ "+S.stars;
   $("#qNext").focus();
@@ -802,7 +1076,7 @@ function rReview(){
 /* ================= ARALASH ================= */
 function startGen({kinds, count, easy, title}){
   const lv = genLevel(S.grade, easy);
-  S.quiz = { title, sub:`Tezkor hisob · ${easy?"oson":S.grade+"-sinf"} daraja · har safar yangi misollar`, qs: genQs(kinds, count, lv), i:0, res:[], answered:false, back:"mix", src:{kind:"gen", kinds, count, easy, title} };
+  S.quiz = { title, sub: +S.grade===1 ? "1-sinf · tezkor test · har safar yangi misollar" : `Tezkor hisob · ${easy?"oson":S.grade+"-sinf"} daraja · har safar yangi misollar`, qs: genQs(kinds, count, lv), i:0, res:[], answered:false, back: +S.grade===1 ? "home" : "mix", src:{kind:"gen", kinds, count, easy, title} };
   go("quiz");
 }
 function startMix({subjects, gen, count, easy, title}){
@@ -813,6 +1087,56 @@ function startMix({subjects, gen, count, easy, title}){
   S.quiz = { title, sub:`${[...subjects, ...(gen?["Tezkor hisob"]:[])].join(" · ")}`, qs, i:0, res:[], answered:false, back:"mix", src:{kind:"mix", subjects, gen, count, easy, title} };
   go("quiz");
 }
+function g1StepsHTML(){
+  return `<div class="g1steps">${Object.entries(G1_KINDS).map(([k,v])=>{
+    const inner = `<span class="row" style="gap:8px;align-items:center;flex-wrap:nowrap"><span class="no">${v.no}</span><b>${esc(v.t)}</b></span><span class="ex num">${esc(v.ex)}</span><small>${esc(v.d)}</small>`;
+    return STEP_KINDS.includes(k)
+      ? `<div class="g1step">${inner}<div class="acts2"><button class="btn sm" type="button" data-g1s="${k}">Qadam-baqadam</button><button class="btn ghost sm" type="button" data-g1="${k}">Tezkor test</button></div></div>`
+      : `<button class="g1step" type="button" data-g1="${k}">${inner}</button>`;
+  }).join("")}</div>`;
+}
+function g1ErrHTML(){
+  const L=g1ErrList(); if (!L.length) return `<p class="muted" style="margin:0">Hozircha xato qayd etilmagan. O‘quvchilar xato qilgan misollar shu yerda chiqadi va keyingi mashqlarda qayta beriladi.</p>`;
+  return `<div class="g1err">${L.slice(0,12).map(r=>`<span class="num">${esc(r.q.q.replace("□","?"))} <small class="muted">· ${r.n} marta</small></span>`).join("")}</div>
+    <div class="row"><button class="btn sun sm" type="button" id="g1ErrGo">Shu misollar ustida ishlash (${Math.min(L.length,10)})</button><button class="btn ghost sm" type="button" id="g1ErrClr">Ro‘yxatni tozalash</button></div>`;
+}
+function startG1(kind, count){
+  startGen({kinds:[kind], count:count||10, easy:false, title:`${G1_KINDS[kind].no}-bosqich · ${G1_KINDS[kind].t}`});
+}
+/* ===== 1-SINF: hamma narsa bitta sahifada (Bosh sahifa) ===== */
+function rHome1(){
+  const M = S.g1Cfg = S.g1Cfg || { count:10 };
+  $("#v-home").innerHTML = `
+    <div class="sheet g1hero">
+      <span class="eyebrow">1-sinf · Matematika</span>
+      <h1 style="font-size:clamp(26px,4vw,38px);margin:0">20 ichida hisob</h1>
+      <p class="muted" style="margin:0;max-width:70ch">Har bir bosqichda uch qadam: <b>qadam-baqadam</b> usulni anglaydi, <b>tezkor test</b> esda qolganini tekshiradi, <b>bellashuv</b> tezlikni oshiradi. Bola qiynalsa, pastroq bosqichga qayting: 10 dan o‘tib qo‘shish son tarkibi va 10 gacha to‘ldirishni bilmasdan o‘zlashmaydi.</p>
+      <div class="row" role="group" aria-label="Testdagi misollar soni"><span class="muted" style="font-size:14px">Testda:</span>${[5,10,15,20].map(n=>`<button class="chip num" type="button" data-gc="${n}" aria-pressed="${M.count===n}">${n} misol</button>`).join("")}</div>
+    </div>
+    ${g1StepsHTML()}
+    <div class="grid g2">
+      <div class="board" style="display:flex;flex-direction:column;gap:10px">
+        <span class="eyebrow" style="color:var(--chalk)">Doskada · 2–4 o‘quvchi</span>
+        <h3 style="margin:0;color:var(--board-ink)">Doskada bellashuv</h3>
+        <p class="muted" style="margin:0">Bosqichni tanlang, keyingi oynada o‘quvchilar sonini (sukut bo‘yicha 3 ta) va ismlarini kiriting. Hamma 3-2-1 sanog‘idan keyin bir vaqtda boshlaydi, har biriga alohida misol chiqadi, javobni raqam tugmalari bilan o‘zi yozadi.</p>
+        <div class="row">${Object.entries(G1_KINDS).map(([k,v])=>`<button class="btn ghost sm" style="color:var(--board-ink);border-color:rgba(255,255,255,.3)" type="button" data-g1d="${k}">${v.no}. ${esc(v.t)}</button>`).join("")}</div>
+      </div>
+      <div class="sheet" style="display:flex;flex-direction:column;gap:10px;padding:18px">
+        <span class="eyebrow">Shu qurilmada</span>
+        <h3 style="margin:0">Ko‘p adashilgan misollar</h3>
+        ${g1ErrHTML()}
+      </div>
+    </div>${sign()}`;
+  $$("#v-home [data-gc]").forEach(c=>c.onclick=()=>{ M.count=+c.dataset.gc; rHome1(); });
+  $$("#v-home [data-g1]").forEach(b=>b.onclick=()=>startG1(b.dataset.g1, M.count));
+  $$("#v-home [data-g1s]").forEach(b=>b.onclick=()=>startSteps(b.dataset.g1s));
+  $$("#v-home [data-g1d]").forEach(b=>b.onclick=()=>{ S.duel=null; S.duelPre={kind:"gen", kinds:[b.dataset.g1d], easy:false}; go("duel"); });
+  const eg=$("#g1ErrGo"); if (eg) eg.onclick=()=>{ const qs=shuffle(g1ErrList().slice(0,10).map(g1FromErr)); S.quiz={ title:"Ko‘p adashilgan misollar", sub:"1-sinf · xatolar ustida ishlash", qs, i:0, res:[], answered:false, back:"home", src:{kind:"gen", kinds:["aralash1"], count:10, easy:false, title:"20 ichida aralash"} }; go("quiz"); };
+  const ec=$("#g1ErrClr"); if (ec) ec.onclick=()=>{ if (confirm("Ko‘p adashilgan misollar ro‘yxati tozalansinmi?")){ G1ERR.set({}); rHome1(); } };
+}
+/* 1-sinfda hozircha bo'sh bo'limlar yashiriladi: hamma narsa Bosh sahifada */
+const G1_HIDDEN_TABS = ["lessons","review","mix"];
+function syncTabs(){ $$(".tab").forEach(t => t.hidden = +S.grade===1 && G1_HIDDEN_TABS.includes(t.dataset.view)); }
 function rMix(){
   const g=S.grade, avail = SUBJECTS[g].filter(s=>lessonsOf(g,s).some(l=>(l.questions||[]).length));
   const M = S.mixCfg = S.mixCfg && S.mixCfg.grade===g ? S.mixCfg : { grade:g, subs:new Set(avail), gen:true, count:15, kinds:new Set(genKindsFor(g)), gcount:20, easy:false };
@@ -871,7 +1195,7 @@ function rDuel(){
   if (S.duel && S.duel.on) return rArena();
   const L = lessonsOf(S.grade).filter(l=>(l.questions||[]).length);
   const pre = S.duelPre || {};
-  const cfg = S.duelCfg = Object.assign({n:2, names:["Azizbek","Madina","Jasur"], target:5, src: L[0]?.id||"gen:all", srcKind: L.length?"lesson":"gen", easy:false}, S.duelCfg||{},
+  const cfg = S.duelCfg = Object.assign({n: +S.grade===1 ? 3 : 2, names:["Azizbek","Madina","Jasur","Laylo"], target:5, src: L[0]?.id||"gen:all", srcKind: L.length?"lesson":"gen", easy:false}, S.duelCfg||{},
     pre.id?{src:pre.id, srcKind:"lesson"}:{}, pre.kind==="all"?{src:"", srcKind:"all"}:{}, pre.kind==="gen"?{src:"gen:"+(pre.kinds.length===1?pre.kinds[0]:"all"), srcKind:"gen", easy:!!pre.easy}:{});
   S.duelPre = null;
   if (cfg.srcKind==="lesson" && cfg.src && !L.some(l=>l.id===cfg.src)) { cfg.src = L[0]?.id||"gen:all"; cfg.srcKind = L.length?"lesson":"gen"; }
@@ -893,12 +1217,12 @@ function rDuel(){
                 ${genKindsFor(S.grade).map(k=>`<option value="G:${k}" ${cfg.srcKind==="gen"&&cfg.src==="gen:"+k?"selected":""}>${GEN_KINDS[k]}</option>`).join("")}
               </optgroup>
             </select></label>
-          <label class="pick" style="color:var(--board-ink);background:transparent;border-color:rgba(255,255,255,.25)"><input type="checkbox" id="dEasy" ${cfg.easy?"checked":""}><span>Tezkor hisobda oson (soddaroq) sonlar</span></label>
-          <div class="row" role="group" aria-label="O‘quvchilar soni">${[2,3].map(n=>`<button class="btn ${cfg.n===n?"sun":"ghost"} sm" style="${cfg.n!==n?"color:var(--board-ink);border-color:rgba(255,255,255,.25)":""}" type="button" data-pn="${n}">${n} o‘quvchi</button>`).join("")}</div>
+          ${+S.grade===1 ? "" : `<label class="pick" style="color:var(--board-ink);background:transparent;border-color:rgba(255,255,255,.25)"><input type="checkbox" id="dEasy" ${cfg.easy?"checked":""}><span>Tezkor hisobda oson (soddaroq) sonlar</span></label>`}
+          <div class="row" role="group" aria-label="O‘quvchilar soni">${(+S.grade===1?[2,3,4]:[2,3]).map(n=>`<button class="btn ${cfg.n===n?"sun":"ghost"} sm" style="${cfg.n!==n?"color:var(--board-ink);border-color:rgba(255,255,255,.25)":""}" type="button" data-pn="${n}">${n} o‘quvchi</button>`).join("")}</div>
           <div class="row" role="group" aria-label="Marra">${[5,7,10].map(n=>`<button class="btn ${cfg.target===n?"sun":"ghost"} sm" style="${cfg.target!==n?"color:var(--board-ink);border-color:rgba(255,255,255,.25)":""}" type="button" data-tg="${n}">Marra: ${n} ball</button>`).join("")}</div>
         </div>
         <div style="display:flex;flex-direction:column;gap:10px">
-          ${[0,1,2].slice(0,cfg.n).map(i=>`<label class="f pc${i+1}" style="color:var(--pc)">${i+1}-o‘quvchi<input class="in" id="dName${i}" value="${esc(cfg.names[i])}" style="background:var(--board-2);color:var(--board-ink);border-color:transparent"></label>`).join("")}
+          ${[0,1,2,3].slice(0,cfg.n).map(i=>`<label class="f pc${i+1}" style="color:var(--pc)">${i+1}-o‘quvchi<input class="in" id="dName${i}" value="${esc(cfg.names[i])}" style="background:var(--board-2);color:var(--board-ink);border-color:transparent"></label>`).join("")}
         </div>
       </div>
       <div class="row" style="margin-top:18px">
@@ -906,7 +1230,9 @@ function rDuel(){
         ${L.length?"":`<span class="muted">Bu sinf uchun hozircha tezkor hisob misollari bor.</span>`}
       </div>
     </div>${sign()}`;
-  const readNames = () => [0,1,2].forEach(i=>{ const el=$("#dName"+i); if(el) cfg.names[i]=el.value.trim()||`${i+1}-o‘quvchi`; });
+  if (+S.grade!==1 && cfg.n>3) cfg.n=3;
+  if (!cfg.names[3]) cfg.names[3]="Laylo";
+  const readNames = () => [0,1,2,3].forEach(i=>{ const el=$("#dName"+i); if(el) cfg.names[i]=el.value.trim()||`${i+1}-o‘quvchi`; });
   const readSrc = () => { const v=$("#dSrc").value||""; cfg.srcKind = v[0]==="L"?"lesson":v[0]==="S"?"subject":v[0]==="G"?"gen":"all"; cfg.src = v[0]==="G" ? "gen:"+v.slice(2) : v.slice(2); const e=$("#dEasy"); if(e) cfg.easy=e.checked; };
   $$("#v-duel [data-pn]").forEach(b=>b.onclick=()=>{ readNames(); readSrc(); cfg.n=+b.dataset.pn; rDuel(); });
   $$("#v-duel [data-tg]").forEach(b=>b.onclick=()=>{ readNames(); readSrc(); cfg.target=+b.dataset.tg; rDuel(); });
@@ -917,7 +1243,7 @@ function startDuel(){
   if (c.srcKind==="gen"){
     const k=c.src.slice(4), kinds = k==="all" ? genKindsFor(S.grade) : [k];
     S.duel = { on:true, title:`Tezkor hisob · ${k==="all"?"aralash":GEN_KINDS[k]}`, pool:[], deck:[], gen:{kinds, lv:genLevel(S.grade, c.easy), used:new Set()}, target:c.target,
-      players: c.names.slice(0,c.n).map(n=>({name:n, score:0, q:null, lock:false, fb:""})), winner:null };
+      players: c.names.slice(0,c.n).map(n=>({name:n, score:0, q:null, lock:false, fb:""})), winner:null, cd:3 };
     S.duel.players.forEach(p=>nextDuelQ(p)); rArena(); return;
   }
   if (c.srcKind==="lesson") ls=S.lessons.filter(l=>l.id===c.src);
@@ -926,7 +1252,7 @@ function startDuel(){
   const pool=[]; ls.forEach(l=>(l.questions||[]).forEach(q=>pool.push({...q, lessonId:l.id})));
   if (!pool.length){ toast("Bu manbada savol yo‘q"); return; }
   const title = c.srcKind==="lesson" ? ls[0].title : c.srcKind==="subject" ? c.src+" takrori" : `${S.grade}-sinf aralash`;
-  S.duel = { on:true, title, pool, deck:mixDeck(pool), target:c.target, players: c.names.slice(0,c.n).map(n=>({name:n, score:0, q:null, lock:false, fb:""})), winner:null };
+  S.duel = { on:true, title, pool, deck:mixDeck(pool), target:c.target, players: c.names.slice(0,c.n).map(n=>({name:n, score:0, q:null, lock:false, fb:""})), winner:null, cd:3 };
   S.duel.players.forEach(p=>nextDuelQ(p));
   rArena();
 }
@@ -940,10 +1266,11 @@ function nextDuelQ(p){
     let k = D.deck.findIndex(x=>!onScreen.has(x.q)); if (k<0) k=0;
     q = D.deck.splice(k,1)[0]; markSeen(q);
   }
+  if (q.g1) q = {...q, type:"input"};          // 1-sinf: javobni tugmalar bilan yozadi, tanlamaydi
   p.q={...q, shown: q.type==="input"?null:shuffle(q.options||[])}; p.lock=false; p.typed="";
 }
 /* Har bir o'quvchining o'z tugmalari: bir vaqtda bosish (multi-touch) va klaviatura zonalari */
-const DUEL_KEYS=[["1","2","3","4"],["7","8","9","0"],["V","B","N","M"]];
+const DUEL_KEYS=[["1","2","3","4"],["7","8","9","0"],["V","B","N","M"],["Q","W","E","R"]];
 const ABC=["a","b","d","e","f","g","h","i","j","k","l","m","n","o","p","q","r","s","t","u","v","x","y","z","o‘","g‘","-","␣"];
 const isNumQ = q => /^\d+$/.test(String(q.answer).trim());
 function kpadHTML(i,q){
@@ -977,7 +1304,7 @@ function renderTrack(){
   t.innerHTML = D.players.map((p,i)=>`<div class="lane"><b class="pc${i+1}" style="color:var(--pc)">${esc(p.name)}</b><div class="road"><i class="pc${i+1}" style="width:${p.score/D.target*100}%"></i></div><b class="num" style="text-align:right">${p.score}</b></div>`).join("");
 }
 function duelKey(i,k){
-  const D=S.duel, p=D&&D.players[i]; if(!p||p.lock||D.winner) return;
+  const D=S.duel, p=D&&D.players[i]; if(!p||p.lock||D.winner||D.cd>0) return;
   if (k==="OK"){ if(p.typed.trim()) duelAnswer(i, p.typed); return; }
   if (k==="⌫") p.typed=p.typed.slice(0,-1);
   else if (p.typed.length<24) p.typed += (k==="␣"?" ":k);
@@ -1001,16 +1328,18 @@ function rArena(){
     <div class="row" style="justify-content:space-between"><div><span class="eyebrow" style="color:var(--chalk)">Duel · marra ${D.target} ball</span><h2 style="font-size:22px">${esc(D.title)}</h2></div>
       <div class="row"><button class="btn ghost sm" style="color:var(--board-ink);border-color:rgba(255,255,255,.3)" type="button" id="dFull">⛶ To‘liq ekran</button><button class="btn ghost sm" style="color:var(--board-ink);border-color:rgba(255,255,255,.3)" type="button" id="dStop">To‘xtatish</button></div></div>
     <div class="track"></div>
-    <div class="players" style="grid-template-columns:repeat(${n},minmax(0,1fr))">${D.players.map((p,i)=>boxHTML(i)).join("")}</div>
-    <p class="muted dhint">Har kim o‘z rangidagi oynada bir vaqtda javob beradi. Klaviaturada: ${D.players.map((p,i)=>`${esc(p.name)} — ${DUEL_KEYS[i].join(" ")}`).join(" · ")}</p>
+    <div class="players n${n}" style="grid-template-columns:repeat(${n},minmax(0,1fr))">${D.players.map((p,i)=>boxHTML(i)).join("")}</div>
+    ${D.cd>0?`<div class="cdown"><b class="num" id="cdNum">${D.cd}</b></div>`:""}
+    <p class="muted dhint">${D.gen && +S.grade===1 ? "Hamma bir vaqtda boshlaydi. Har kim o‘z rangidagi oynada javobni raqam tugmalari bilan yozib, OK ni bosadi." : `Har kim o‘z rangidagi oynada bir vaqtda javob beradi. Klaviaturada: ${D.players.map((p,i)=>`${esc(p.name)} — ${DUEL_KEYS[i].join(" ")}`).join(" · ")}`}</p>
   </div>${sign()}`;
   renderTrack();
   D.players.forEach((p,i)=>bindBox(i));
+  if (D.cd>0) duelCountdown(D);
   $("#dStop").onclick=()=>{ if(document.fullscreenElement) document.exitFullscreen().catch(()=>{}); S.duel=null; rDuel(); };
   $("#dFull").onclick=()=>{ const el=$("#v-duel"); if(document.fullscreenElement) document.exitFullscreen().catch(()=>{}); else if(el.requestFullscreen) el.requestFullscreen().catch(()=>{}); };
 }
 document.addEventListener("keydown", e=>{
-  const D=S.duel; if(!D||!D.on||D.winner||$("#v-duel").hidden) return;
+  const D=S.duel; if(!D||!D.on||D.winner||D.cd>0||$("#v-duel").hidden) return;
   if (e.target.closest && e.target.closest("input,textarea,select")) return;
   const key=e.key.length===1?e.key.toUpperCase():e.key;
   D.players.forEach((p,i)=>{
@@ -1018,17 +1347,31 @@ document.addEventListener("keydown", e=>{
     const btn=$$("#pb"+i+" .opt")[k]; if(btn){ e.preventDefault(); duelAnswer(i, btn.dataset.o, btn); }
   });
 });
+/* Hamma teng boshlasin: 3-2-1 sanoq tugamaguncha savollar yopiq */
+function duelCountdown(D){
+  const arena=$("#v-duel .duel-arena"); if (arena) arena.classList.add("counting");
+  if (D._cdT) return;
+  D._cdT = setInterval(()=>{
+    if (S.duel!==D){ clearInterval(D._cdT); return; }
+    D.cd--;
+    const num=$("#cdNum");
+    if (D.cd>0){ if (num){ num.textContent=D.cd; num.style.animation="none"; void num.offsetWidth; num.style.animation=""; } }
+    else { clearInterval(D._cdT); D._cdT=null; const a=$("#v-duel .duel-arena"); if (a) a.classList.remove("counting");
+      const c=$("#v-duel .cdown"); if (c){ c.innerHTML=`<b>Boshla!</b>`; setTimeout(()=>c.remove(), 700); } }
+  }, 900);
+}
 function duelAnswer(i, v, btn){
-  const D=S.duel, p=D.players[i]; if (p.lock||D.winner) return; p.lock=true;
-  const ok=isRight(p.q, v); recordAnswer(p.q.lessonId, ok);
+  const D=S.duel, p=D.players[i]; if (p.lock||D.winner||D.cd>0) return; p.lock=true;
+  const ok=isRight(p.q, v); recordAnswer(p.q.lessonId, ok); g1Mark(p.q, ok);
   if (ok){ p.score++; p.fb="To‘g‘ri! Bir qadam oldinga."; } else p.fb=`Xato. To‘g‘ri javob: ${p.q.answer}`;
   renderBox(i); renderTrack();
+  if (!ok && p.q.g1){ const f=$("#pf"+i); if (f) f.insertAdjacentHTML("afterend", p.q.viz); }
   const box=$("#pb"+i);
   $$(".opt",box).forEach(b=>{ if(norm(b.dataset.o)===norm(p.q.answer)) b.classList.add("ok"); if(!ok && b.dataset.o===v) b.classList.add("no"); });
   const d=$("#dIn"+i); if(d) d.classList.add(ok?"ok":"no");
   if (!ok) box.classList.add("shake");
   if (p.score>=D.target){ D.winner=p.name; confetti(); setTimeout(rArena, 500); return; }
-  setTimeout(()=>{ if(S.duel!==D||D.winner) return; nextDuelQ(p); p.fb=""; renderBox(i); }, ok?900:1700);
+  setTimeout(()=>{ if(S.duel!==D||D.winner) return; nextDuelQ(p); p.fb=""; renderBox(i); }, ok?900:(p.q.g1?3800:1700));
 }
 function confetti(){
   if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
